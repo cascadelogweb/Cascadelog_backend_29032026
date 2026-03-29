@@ -1,0 +1,44 @@
+[
+  {
+    "id": "dfbf8c65-a37c-46fd-9d19-3d6abb305eab",
+    "email": "cascadelog.web@gmail.com",
+    "role": "User",
+    "full_name": null,
+    "status": true
+  },
+  {
+    "id": "a540d775-54c7-45b7-b02d-9af5e8241e92",
+    "email": "cascadeadmin@gmail.com",
+    "role": "Admin",
+    "full_name": "Cascade Admin",
+    "status": true
+  },
+  {
+    "id": "5120df1f-3d48-4152-b9c1-6f65de3ef6a5",
+    "email": "madhankumarnavaladi@gmail.com",
+    "role": "User",
+    "full_name": "Madhankumar N ",
+    "status": true
+  },
+  {
+    "id": "f3d03219-b3f4-4e36-b965-a29a328f822e",
+    "email": "thanushssekar2004@gmail.com",
+    "role": "User",
+    "full_name": "Thanush Sekar",
+    "status": true
+  },
+  {
+    "id": "be5c4e7a-a472-4c28-a84c-cef2ab924350",
+    "email": "gokulanand64@gmail.com",
+    "role": "User",
+    "full_name": "Gokul",
+    "status": true
+  },
+  {
+    "id": "21a1946e-9ee4-420c-89e3-fc01ffbd61d5",
+    "email": "funformine2004@gmail.com",
+    "role": "User",
+    "full_name": "Thanush s",
+    "status": true
+  }
+]
